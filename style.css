@@ -1,0 +1,105 @@
+body {
+  background: linear-gradient(135deg, #a8e6cf, #dcedc1);
+  font-family: 'Poppins', sans-serif;
+  color: #333;
+}
+
+.card:hover {
+  transform: translateY(-8px);
+  transition: 0.3s ease;
+  box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+}
+
+.btn-success:hover {
+  background-color: #2d85eb;
+  transform: scale(1.05);
+}
+
+h2 {
+  color: #6a85dd;
+  font-weight: bold;
+
+}
+.navbar {
+  background: linear-gradient(90deg, #007bff, #00c6ff);
+  box-shadow: 0 3px 6px rgba(0,0,0,0.3);
+}
+
+.nav-link {
+  color: white !important;
+  font-weight: bold;
+  transition: all 0.3s;
+}
+
+.nav-link:hover {
+  color: #00ffea !important;
+  text-shadow: 0 0 15px #00ffff;
+}
+body {
+    font-family: Arial, sans-serif;
+    color: #333;
+    margin: 0;
+    padding: 0;
+}
+
+.card {
+    transition: transform 0.3s, box-shadow 0.3s;
+    cursor: pointer;
+}
+
+.card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.3);
+}
+
+.info-btn {
+    background-color: #ffeb3b;
+    color: #333;
+    font-weight: bold;
+}
+
+.info-btn:hover {
+    background-color: #fdd835;
+    color: #000;
+}
+
+footer {
+    color: white;
+    font-weight: bold;
+    padding: 20px 0;
+    text-align: center;
+}
+
+section.container {
+    padding-top: 60px;
+    padding-bottom: 60px;
+}
+
+h2 {
+    font-weight: bold;
+}
+
+h5 {
+    font-weight: bold;
+}
+
+p.lead {
+    font-size: 1.2rem;
+    margin-bottom: 30px;
+}
+
+body.agua {
+    background: linear-gradient(135deg, #00c6ff, #0072ff);
+}
+
+body.animales {
+    background: linear-gradient(135deg, #ff9a9e, #fad0c4);
+}
+
+body.plastico {
+    background: linear-gradient(135deg, #a8e063, #56ab2f);
+}
+
+body.reciclaje {
+    background: linear-gradient(135deg, #ffb347, #ffcc33);
+}
